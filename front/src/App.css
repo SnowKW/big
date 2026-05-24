@@ -1,0 +1,276 @@
+.page {
+  width: 100%;
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+.hero {
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  color: var(--text-h);
+}
+
+.slogan {
+  margin: 0.4rem 0 0;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0;
+  color: var(--text);
+}
+
+.author {
+  margin: 0.25rem 0 0;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.social {
+  display: flex;
+  gap: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.8125rem;
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.social a:hover {
+  color: var(--text-h);
+}
+
+.module {
+  margin-top: 2.5rem;
+}
+
+.module + .module {
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.module-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--text-h);
+}
+
+.module-subtitle {
+  margin: 0 0 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--text);
+}
+
+.module-description {
+  margin: 0 0 1.25rem;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.module-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.module-list li + li article {
+  border-top: 1px solid var(--border);
+}
+
+.module-list article {
+  padding: 1.25rem 0;
+}
+
+.module-list h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--text-h);
+}
+
+.module-list p {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+/* 空状态提示 */
+.module-empty {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text);
+  opacity: 0.5;
+  padding: 0.5rem 0;
+}
+
+/* 文件图标 */
+.file-icon {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 0.4rem;
+  margin-bottom: 0.1rem;
+  opacity: 0.55;
+  flex-shrink: 0;
+}
+
+/* 文章标题点击按钮 */
+.post-link {
+  all: unset;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  color: var(--text-h);
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+  transition: opacity 0.15s ease;
+}
+
+.post-link:hover {
+  opacity: 0.65;
+}
+
+/* 文章详情页 */
+.article-header {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 2rem;
+}
+
+.back-btn {
+  all: unset;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--text);
+  transition: color 0.15s ease;
+}
+
+.back-btn:hover {
+  color: var(--text-h);
+}
+
+.article-body {
+  padding-bottom: 4rem;
+}
+
+/* Markdown 渲染内容样式 */
+.article-content h1 {
+  font-size: 1.625rem;
+  font-weight: 700;
+  color: var(--text-h);
+  margin: 0 0 1.5rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.article-content h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 2rem 0 0.75rem;
+}
+
+.article-content h3 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 1.5rem 0 0.5rem;
+}
+
+.article-content p {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text);
+}
+
+.article-content ul,
+.article-content ol {
+  padding-left: 1.5rem;
+  margin: 0 0 1rem;
+  color: var(--text);
+}
+
+.article-content li {
+  margin-bottom: 0.4rem;
+  line-height: 1.7;
+}
+
+.article-content blockquote {
+  margin: 1.5rem 0;
+  padding: 0.75rem 1.25rem;
+  border-left: 3px solid var(--border);
+  color: var(--text);
+  font-style: italic;
+}
+
+.article-content pre {
+  background: var(--border);
+  padding: 1rem 1.25rem;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-size: 0.875rem;
+  margin: 1rem 0;
+}
+
+.article-content code {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 0.875em;
+  background: var(--border);
+  padding: 0.1em 0.35em;
+  border-radius: 3px;
+}
+
+.article-content pre code {
+  background: none;
+  padding: 0;
+}
+
+.article-content hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2rem 0;
+}
+
+.article-content a {
+  color: var(--text-h);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* 加载状态 */
+.article-loading {
+  padding: 4rem 0;
+  text-align: center;
+  color: var(--text);
+  font-size: 0.9375rem;
+}
